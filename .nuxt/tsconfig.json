@@ -163,7 +163,6 @@
   ],
   "exclude": [
     "../node_modules",
-    "../../../node_modules",
     "../node_modules/.pnpm/nuxt@4.1.3_@parcel+watcher@2.5.1_@vue+compiler-sfc@3.5.22_db0@0.3.4_ioredis@5.8.1_magic_f3eb3f55a87e6860f476fd1419525578/node_modules/nuxt/node_modules",
     "../node_modules/.pnpm/@nuxt+devtools@2.6.5_vite@7.1.9_jiti@2.6.1_terser@5.44.0_yaml@2.8.1__vue@3.5.22/node_modules/@nuxt/devtools/node_modules",
     "../node_modules/.pnpm/@nuxt+telemetry@2.6.6_magicast@0.3.5/node_modules/@nuxt/telemetry/node_modules",
